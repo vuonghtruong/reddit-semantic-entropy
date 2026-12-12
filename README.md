@@ -1,24 +1,14 @@
-# reddit-semantic-entropy
-This is the data and codes for reproducing Figures in Truong et al. (2026)
+# Circadian semantic exploration
 
-## Revised scripts and figures, 9 December 2026
+Processed data and Python scripts for *Circadian Modulation of Semantic Exploration in Social Media Language* (Python 3.10–3.13).
 
-The current plotting scripts and Figures 1–7 and S1–S3 are in
-[revision_2026_12](revision_2026_12/README.md).
-That folder also includes a combined PDF preview and instructions for running
-the scripts with the input package shared by the authors.
+```bash
+python -m pip install -r requirements.txt
+python reproduce.py
+```
 
-Figure 2 includes all four countries' solar correlations. Figure 3 uses two rows,
-and Figure 4 places its three panels in one row. Significance annotations and
-the exploratory interpretation are explained in the revision README.
+The script regenerates Figures 1–7 and S1–S3 in `Figures/` and summary results in `Results/`.
 
-Shield: [![CC BY 4.0][cc-by-shield]][cc-by]
+Only processed data and plotting assets are included. Raw Reddit text, post/author identifiers and individual embeddings are not shared. The DST heatmaps and cluster scatterplots use saved raster plotting assets; the other panels are calculated from the supplied summary tables. Saved uncertainty estimates and permutation results are retained.
 
-This work is licensed under a
-[Creative Commons Attribution 4.0 International License][cc-by].
-
-[![CC BY 4.0][cc-by-image]][cc-by]
-
-[cc-by]: http://creativecommons.org/licenses/by/4.0/
-[cc-by-image]: https://i.creativecommons.org/l/by/4.0/88x31.png
-[cc-by-shield]: https://img.shields.io/badge/License-CC%20BY%204.0-lightgrey.svg
+The authors' processed data are shared under [CC BY 4.0](LICENSE). The digitized emotion profiles are adapted from [Dzogang et al. (2017)](https://doi.org/10.1177/2398212817744501), [CC BY-NC 4.0](https://creativecommons.org/licenses/by-nc/4.0/). Map assets retain their original rights.

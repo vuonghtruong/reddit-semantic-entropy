@@ -1,0 +1,5 @@
+same_topic_sentence,different_topics_sentence,same_topic_local,different_topics_local,global_entropy
+I love playing football on weekends.,I love playing football on weekends.,-0.04312037,0.5084896,-4197.272191340674
+The football match was exciting yesterday.,The stock market crashed today.,0.18917692,0.6460057,-4196.580249668523
+Soccer is my favorite sport.,I cooked a delicious dinner last night.,0.17514664,0.42560238,-4180.554985154469
+I practice football every day.,The new movie was fantastic.,0.17514664,0.5084896,
