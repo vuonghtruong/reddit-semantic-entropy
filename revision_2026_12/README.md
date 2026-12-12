@@ -4,30 +4,47 @@ This folder contains the 9 December 2026 figure revision for *Circadian Modulati
 
 `Figures/` provides Figures 1–7 and S1–S3 as 600-dpi PNG and PDF files at 175 mm width. `Figure_set_preview.pdf` combines the ten figures.
 
-## Run the scripts with the shared input package
+## Public aggregate data, 12 December 2026
 
-The plotting scripts require the prepared inputs from the collaborator data package. Place its `source_data/` and `source_assets/` folders alongside `code/` in this directory. The expected structure is
+The [source_data](source_data/README.md) folder now supplies thirteen aggregate
+CSV tables containing entropy profiles, posting counts, sentiment/solar means,
+daily DST phase estimates, five-day phase estimates and estimator checks.
+The authors' aggregate tables are licensed under
+[CC BY 4.0](source_data/LICENSE.md), to the extent the authors hold the relevant
+rights. No raw Reddit text, post or author identifiers, author keys, per-post
+scores or per-post embeddings/projections are included.
 
-```text
-revision_2026_12/
-  code/
-  source_data/
-    core/
-    dst/
-    empirical_clusters/
-    estimator_checks/
-  source_assets/
-  requirements.txt
-```
-
-The input package can be requested from the authors. It contains the saved aggregate plotting tables, fixed two-dimensional cluster projection and map assets. With these inputs in place, run
+Install the plotting requirements and run the aggregate-only workflow:
 
 ```bash
 python -m pip install -r requirements.txt
-python code/reproduce.py
+python code/reproduce_aggregate.py
 ```
 
-Outputs are written to `Figures/`, `solar_analysis/` and `plot_audits/`. This is the aggregate-to-figure workflow. Upstream text-to-score calculation additionally requires the original submission text, model and score-generation workflow.
+This reproduces Figure 1B as a standalone panel, Figures 3, 5 and 7, and the
+solar-correlation statistics for Figure 2E–H, writing to
+`aggregate_reproduction/`. The saved monthly means also support replotting
+the seasonal entropy and posting-volume heatmaps. The CSV files are unchanged
+from the saved manuscript analyses; checksums and column names are recorded
+in [MANIFEST.json](source_data/MANIFEST.json).
+
+## Full figure workflow and remaining inputs
+
+The original `python code/reproduce.py` expects the complete collaborator input
+package. In addition to the public aggregates, it requires the unchanged map
+assets, the date-hour DST heatmap table, the January per-post cluster projection,
+the external emotion-profile digitizations, and conceptual-example inputs.
+These are not included in this aggregate-only release. The fine-grained DST
+table contains eight cells with fewer than five posts, including one single-post
+cell, so that table is withheld publicly. Daily and five-day fitted phase
+summaries remain available; the underlying manuscript analysis was not changed.
+
+The public tables support reproduction from saved summaries. Recomputing
+embeddings, individual entropy scores, shuffles, bootstrap distributions or
+daily coefficient fits requires the original data and upstream analysis code;
+this plotting release is not a full text-to-results package. Raw Reddit data
+must be accessed through an authorized route under the applicable terms.
+See the [data README](source_data/README.md) for the scope and limitations.
 
 ## Current figure layout
 

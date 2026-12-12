@@ -1,0 +1,350 @@
+{
+  "release_date": "2026-12-12",
+  "license": "CC-BY-4.0",
+  "scope": "Author-generated aggregate numerical tables only",
+  "n_csv_files": 13,
+  "total_csv_bytes": 463836,
+  "raw_text_included": false,
+  "post_identifiers_included": false,
+  "author_identifiers_included": false,
+  "per_post_scores_or_embeddings_included": false,
+  "all_csv_files_byte_identical_to_saved_analysis": true,
+  "annual_query_cohort": 2933116,
+  "files": [
+    {
+      "path": "core/local_hour.csv",
+      "bytes": 8688,
+      "sha256": "24eb7228ef55f59366945a7a29fe9353b65c37a98fbd9578a1727b407e3c9fb2",
+      "rows": 96,
+      "columns": [
+        "country",
+        "hour",
+        "local_mean",
+        "ci_low",
+        "ci_high",
+        "n_posts",
+        "n_posts_in_valid_dates",
+        "n_dates"
+      ],
+      "minimum_positive_count": {
+        "n_posts": 3171.0,
+        "n_posts_in_valid_dates": 3171.0
+      }
+    },
+    {
+      "path": "core/local_month_hour.csv",
+      "bytes": 94514,
+      "sha256": "1e567f6020572de5f5695840bfceb1ef377761db594abb7aa430d62a77e845a1",
+      "rows": 1152,
+      "columns": [
+        "country",
+        "month",
+        "hour",
+        "local_mean",
+        "local_sem",
+        "count",
+        "sentiment_mean"
+      ],
+      "minimum_positive_count": {
+        "count": 222.0
+      }
+    },
+    {
+      "path": "core/global_month_hour.csv",
+      "bytes": 46840,
+      "sha256": "326a79f19cad244268050c6ca48b9780db8b331a756c2cca1e63cc293a7e9e9b",
+      "rows": 1152,
+      "columns": [
+        "month",
+        "loc_country",
+        "local_hour",
+        "global_entropy",
+        "n_posts"
+      ],
+      "minimum_positive_count": {
+        "n_posts": 222.0
+      }
+    },
+    {
+      "path": "core/legacy_global_month_hour.csv",
+      "bytes": 47206,
+      "sha256": "a82663698b61c2f36fc30d73f7b8e17cd357acffa588ff462574a4cc6563b8d3",
+      "rows": 1152,
+      "columns": [
+        "month",
+        "loc_country",
+        "local_hour",
+        "global_entropy",
+        "n_posts"
+      ],
+      "minimum_positive_count": {
+        "n_posts": 231.0
+      }
+    },
+    {
+      "path": "core/sun_month.csv",
+      "bytes": 4169,
+      "sha256": "93844dbdd94f3e02792f571ffc4f97674ae2cb9ac84760620d185333d24bd9ab",
+      "rows": 48,
+      "columns": [
+        "country",
+        "month",
+        "sunrise_mean",
+        "sunrise_std",
+        "sunset_mean",
+        "sunset_std"
+      ],
+      "minimum_positive_count": {}
+    },
+    {
+      "path": "core/uk_sentiment_hour.csv",
+      "bytes": 1077,
+      "sha256": "895513d73ab80537dd78d65e2f6108df9bfb53bb1c4073bfeba36529d4791c1d",
+      "rows": 24,
+      "columns": [
+        "hour",
+        "semantic_entropy",
+        "sentiment_mean"
+      ],
+      "minimum_positive_count": {}
+    },
+    {
+      "path": "dst/dst_daily_phase.csv",
+      "bytes": 69384,
+      "sha256": "975a036d65c0adb3fe902f8c219362ed710bc973cf45e3e60d0ebc779caccd53",
+      "rows": 244,
+      "columns": [
+        "series",
+        "event",
+        "cohort",
+        "event_day",
+        "local_date",
+        "transition_date",
+        "baseline_phase_h",
+        "baseline_resultant_length",
+        "n_baseline_posts",
+        "delta_phase_h",
+        "delta_phase_descriptive_h",
+        "baseline_weak_dates",
+        "baseline_phase_available",
+        "delta_phase_reliable",
+        "delta_ci_low_h",
+        "delta_ci_high_h",
+        "delta_ci_low_simulated_h",
+        "delta_ci_high_simulated_h",
+        "phase_h",
+        "phase_weak",
+        "harmonic_wald_p",
+        "amplitude",
+        "mesor",
+        "n_posts",
+        "n_hours",
+        "fit_available",
+        "phase_available",
+        "fit_status",
+        "r_squared",
+        "phase_draw_resultant_length",
+        "n_fit_posts"
+      ],
+      "minimum_positive_count": {
+        "n_posts": 910.0,
+        "n_fit_posts": 910.0
+      }
+    },
+    {
+      "path": "estimator_checks/annual_global_hourly.csv",
+      "bytes": 18881,
+      "sha256": "00fdf4f2c800fb5b5fecf99f8b0b7c33aba799ade909053151e54d456f0dcefd",
+      "rows": 96,
+      "columns": [
+        "country",
+        "hour",
+        "global_mean",
+        "subsample_low",
+        "subsample_high",
+        "pca32_mean",
+        "pca32_subsample_low",
+        "pca32_subsample_high",
+        "null_mean",
+        "null_low",
+        "null_high",
+        "n_query_posts"
+      ],
+      "minimum_positive_count": {
+        "n_query_posts": 3171.0
+      }
+    },
+    {
+      "path": "estimator_checks/annual_legacy_KL_hourly.csv",
+      "bytes": 52356,
+      "sha256": "0539207dee43041632d141334a0629086a13d8167cc465105bb13fc9b6f93ea9",
+      "rows": 384,
+      "columns": [
+        "country",
+        "metric",
+        "hour",
+        "observed_mean",
+        "null_mean",
+        "null_centered_mean",
+        "null_low",
+        "null_high",
+        "n_months",
+        "n_sample_queries_per_month_hour"
+      ],
+      "minimum_positive_count": {}
+    },
+    {
+      "path": "estimator_checks/five_day_phase.csv",
+      "bytes": 107558,
+      "sha256": "1744b45df78022fff053c9e4a9b0665265883ba64d8e9bef37da46d3af694b78",
+      "rows": 276,
+      "columns": [
+        "scheme",
+        "series",
+        "event",
+        "cohort",
+        "window_start",
+        "window_end",
+        "center_day",
+        "n_days",
+        "baseline_phase_h",
+        "baseline_p",
+        "baseline_weak",
+        "crosses_transition",
+        "delta_phase_descriptive_h",
+        "delta_phase_h",
+        "delta_ci_low_h",
+        "delta_ci_high_h",
+        "delta_phase_reliable",
+        "loo_phase_max_deviation_h",
+        "loo_delta_min_h",
+        "loo_delta_max_h",
+        "loo_delta_max_deviation_h",
+        "phase_h",
+        "phase_ci_low_h",
+        "phase_ci_high_h",
+        "phase_weak",
+        "phase_available",
+        "harmonic_wald_p",
+        "amplitude",
+        "mesor",
+        "beta_cos",
+        "beta_sin",
+        "phase_draw_resultant_length"
+      ],
+      "minimum_positive_count": {}
+    },
+    {
+      "path": "estimator_checks/Table_2_corrected_global.csv",
+      "bytes": 2383,
+      "sha256": "2cd6c0cc1056d22124605a653ef09704ca91916f3695e1183fc0cbdad332a38e",
+      "rows": 4,
+      "columns": [
+        "country",
+        "mesor",
+        "amplitude",
+        "phase_h",
+        "beta_cos",
+        "beta_sin",
+        "r_squared",
+        "p_lrt_24hour_descriptive",
+        "p_perm_centered",
+        "p_perm_amplitude_upper",
+        "pca32_amplitude",
+        "pca32_phase_h",
+        "pca32_p_perm_centered",
+        "n_sample",
+        "balanced_draws",
+        "n_permutations",
+        "n_months",
+        "n_query_posts",
+        "amplitude_subsample_low",
+        "amplitude_subsample_high",
+        "phase_subsample_low",
+        "phase_subsample_high",
+        "uncertainty",
+        "score_definition",
+        "p_fdr",
+        "pca32_p_fdr"
+      ],
+      "minimum_positive_count": {
+        "n_query_posts": 332049.0
+      }
+    },
+    {
+      "path": "estimator_checks/Table_exploratory_legacy_KL.csv",
+      "bytes": 8318,
+      "sha256": "554a01720f0e099e2cf3bf58d0fd5bd4986834cc03e605de9c457a31c49a68ab",
+      "rows": 16,
+      "columns": [
+        "country",
+        "metric",
+        "mesor",
+        "amplitude",
+        "phase_h",
+        "beta_cos",
+        "beta_sin",
+        "null_centered_mesor",
+        "null_centered_amplitude",
+        "null_centered_phase_h",
+        "null_centered_beta_cos",
+        "null_centered_beta_sin",
+        "p_perm_centered",
+        "n_permutations",
+        "n_months",
+        "n_sample_queries_per_month_hour",
+        "n_full_reference_rows",
+        "minimum_null_eligible_queries",
+        "analysis_status",
+        "uncertainty",
+        "p_fdr",
+        "phase_h_descriptive",
+        "null_centered_phase_h_descriptive"
+      ],
+      "minimum_positive_count": {}
+    },
+    {
+      "path": "estimator_checks/Table_1_corrected_local.csv",
+      "bytes": 2462,
+      "sha256": "2a50aec2e70a9cb64611c8a80cb239591ac466483351081f39a971eaee5c9f4e",
+      "rows": 4,
+      "columns": [
+        "country",
+        "n_posts",
+        "n_dates",
+        "mesor",
+        "amplitude",
+        "phase_h",
+        "r_squared",
+        "beta_cos",
+        "beta_sin",
+        "amplitude_ci_low",
+        "amplitude_ci_high",
+        "phase_ci_low",
+        "phase_ci_high",
+        "p_within_month",
+        "p_within_date",
+        "curve_target",
+        "uncertainty",
+        "permutations",
+        "bootstrap_draws_requested",
+        "bootstrap_draws_valid",
+        "bootstrap_draws_failed",
+        "bootstrap_draws_attempted",
+        "bootstrap_failed_empty",
+        "bootstrap_failed_nonfinite",
+        "n_posts_in_valid_dates",
+        "n_dates_calendar_total",
+        "n_dates_with_posts",
+        "n_dates_excluded_min_hours",
+        "p_within_month_fdr",
+        "p_within_date_fdr",
+        "phase_reliable"
+      ],
+      "minimum_positive_count": {
+        "n_posts": 332049.0,
+        "n_posts_in_valid_dates": 332049.0
+      }
+    }
+  ]
+}
